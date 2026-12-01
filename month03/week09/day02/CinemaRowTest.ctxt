@@ -1,0 +1,7 @@
+#BlueJ class context
+#Tue Dec 01 17:34:04 ULAT 2026
+comment0.target=CinemaRowTest
+comment1.target=void testBookingAndFreeCount()
+comment2.target=void testAdjacentFreeSeats()
+comment3.target=void testInvalidSeatIndex()
+numComments=4

@@ -1,0 +1,7 @@
+#BlueJ class context
+#Tue Dec 01 17:13:37 ULAT 2026
+comment0.target=DiceStatsTest
+comment1.target=void testInitialStateIsZero()
+comment2.target=void testValidRollsRecorded()
+comment3.target=void testInvalidFaceValuesIgnored()
+numComments=4

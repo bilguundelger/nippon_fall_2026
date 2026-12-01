@@ -1,0 +1,11 @@
+#BlueJ class context
+#Tue Dec 01 17:53:39 ULAT 2026
+comment0.target=PlaylistManager
+comment1.target=PlaylistManager()
+comment2.params=s
+comment2.target=void addTrack(Song)
+comment3.params=artist
+comment3.target=java.util.ArrayList getSongsByArtist(java.lang.String)
+comment4.params=minSeconds
+comment4.target=int removeShortSongs(int)
+numComments=5
