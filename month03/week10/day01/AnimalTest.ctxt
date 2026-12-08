@@ -1,0 +1,9 @@
+#BlueJ class context
+#Tue Dec 08 17:31:06 ULAT 2026
+comment0.target=AnimalTest
+comment0.text=\n The test class AnimalTest.\n\n @author  (your name)\n @version (a version number or a date)\n
+comment1.target=void testAnimalNameSound()
+comment2.target=void testDogNameSound()
+comment3.target=void testCatNameSound()
+comment4.target=void testCowNameSound()
+numComments=5

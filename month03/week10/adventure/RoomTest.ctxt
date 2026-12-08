@@ -1,0 +1,11 @@
+#BlueJ class context
+#Tue Dec 08 13:53:57 ULAT 2026
+comment0.target=RoomTest
+comment0.text=\n Room-\u0438\u0439\u043D \u0442\u0435\u0441\u0442.\n
+comment1.target=void setUp()
+comment2.target=void exitLeadsToNeighbour()
+comment3.target=void unknownExitIsNull()
+comment4.target=void setExitReplacesTheOldOne()
+comment5.target=void noExitsString()
+comment6.target=void exitStringListsExitsInOrder()
+numComments=7
