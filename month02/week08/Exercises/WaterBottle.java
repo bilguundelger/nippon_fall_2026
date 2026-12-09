@@ -19,7 +19,6 @@ public class WaterBottle {
         return waterMl;
     }
 
-    
     public void fill(int amount) {
         if (amount > 0) {
             if (waterMl + amount <= capacityMl) {
@@ -30,7 +29,6 @@ public class WaterBottle {
         }
     }
 
-    
     public void drink(int amount) {
         if (amount > 0) {
             if (waterMl - amount >= 0) {
