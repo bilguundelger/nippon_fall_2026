@@ -1,0 +1,8 @@
+#BlueJ class context
+#Tue Dec 15 14:11:26 ULAT 2026
+comment0.target=CakeCustomer
+comment0.text=customerName \u043D\u044D\u0440\u0442\u044D\u0439, \u0445\u043E\u043E\u043B \u0430\u0432\u0430\u0445 \u04AF\u0439\u043B\u0447\u043B\u04AF\u04AF\u043B\u044D\u0433\u0447.
+comment1.params=customerName
+comment1.target=CakeCustomer(java.lang.String)
+comment2.target=int getServiceMinutes()
+numComments=3

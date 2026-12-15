@@ -1,0 +1,18 @@
+#BlueJ class context
+#Mon Dec 14 16:44:48 ULAT 2026
+comment0.target=GameTest
+comment0.text=\n Game-\u0438\u0439\u043D \u0442\u0435\u0441\u0442\: \u043A\u0430\u043C\u043F\u0443\u0441 \u0434\u043E\u0442\u043E\u0440 \u044F\u0432\u0430\u0445.\n
+comment1.target=void setUp()
+comment10.target=void quitSaysGoodbye()
+comment11.target=void lookShowsTheItems()
+comment12.target=void takeMovesTheItemIntoTheBag()
+comment13.target=void takeMissingItem()
+comment2.target=void startsOutside()
+comment3.target=void goEastEntersTheLobby()
+comment4.target=void wallKeepsYouInPlace()
+comment5.target=void walkToTheLibrary()
+comment6.target=void playGoEast()
+comment7.target=void goWithoutDirectionAsks()
+comment8.target=void emptyLineAsks()
+comment9.target=void unknownCommandIsNamed()
+numComments=14
